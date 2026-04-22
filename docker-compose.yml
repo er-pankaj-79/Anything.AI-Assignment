@@ -23,9 +23,9 @@ services:
     environment:
       NODE_ENV: production
       PORT: 5000
-      MONGODB_URI: mongodb+srv://pankajswami121006_db_user:AabGP1xe4Fzn9BBF@cluster0.rtginx0.mongodb.net/
-      JWT_SECRET: jwtserecetkknfslmflslnjsjivnoepappankajswamikdsmocoeri
-      JWT_REFRESH_SECRET: JWT_REFRESH_SECRETkcaondnfjappankajswamilsapoharkanjfvnjv
+      MONGODB_URI: jajaodna..Dummb
+      JWT_SECRET: ...................................................smmmmmmmmdumb
+      JWT_REFRESH_SECRET: jlfnalaldnanfjappankajswamilsapoharkanjfvnjvdumb
       JWT_EXPIRE: 15m
       JWT_REFRESH_EXPIRE: 7d
       CLIENT_URL: http://localhost:3000
